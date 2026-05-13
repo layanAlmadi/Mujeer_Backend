@@ -1,0 +1,3603 @@
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"price":50.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [price] => 50
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 9, Price: 50
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"price":80.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [price] => 80
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 9, Price: 80
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"price":80.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [price] => 80
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 9, Price: 80
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"availability":[{"day":"2026-02-01","time":"19:20:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-01
+                    [time] => 19:20:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"price":80.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [price] => 80
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 9, Price: 80
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"availability":[{"day":"2026-02-01","time":"19:20:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-01
+                    [time] => 19:20:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"price":80.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [price] => 80
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 9, Price: 80
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"availability":[{"day":"2026-02-01","time":"19:20:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-01
+                    [time] => 19:20:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"price":80.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [price] => 80
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 9, Price: 80
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"availability":[{"day":"2026-02-01","time":"19:20:00"},{"day":"2026-01-31","time":"19:20:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-01
+                    [time] => 19:20:00
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-01-31
+                    [time] => 19:20:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 9
+Raw input: {"lawyer_id":9,"availability":[{"day":"2026-01-31","time":"19:40:00"}],"action":"save_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":9,"price":20.0,"action":"update_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":9,"availability":[{"day":"2026-01-31","time":"19:40:00"}],"action":"save_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"price":80.0,"action":"update_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"price":60.0,"action":"update_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-13","time":"20:40:00"},{"day":"2026-02-14","time":"20:40:00"}],"action":"save_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"price":30.0,"action":"update_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-05","time":"08:00:00"}],"action":"save_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"price":80.0,"action":"update_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-11","time":"06:20:00"},{"day":"2026-02-12","time":"06:20:00"}],"action":"save_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"price":50.0,"action":"update_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"price":50.0,"action":"update_price"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-11","time":"06:20:00"},{"day":"2026-02-12","time":"06:20:00"}],"action":"save_availability"}
+=== New Request ===
+Method: POST
+Raw input: 
+Parsed input: Array
+(
+)
+
+Action: 
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"price":50.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [price] => 50
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 8, Price: 50
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-11","time":"06:20:00"},{"day":"2026-02-12","time":"06:20:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-11
+                    [time] => 06:20:00
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-02-12
+                    [time] => 06:20:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"price":12.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [price] => 12
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 8, Price: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"price":12.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [price] => 12
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 8, Price: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-04","time":"20:48:06"},{"day":"2026-02-04","time":"21:10:31"},{"day":"2026-02-04","time":"21:12:25"},{"day":"2026-02-04","time":"07:00:00"},{"day":"2026-02-05","time":"20:48:06"},{"day":"2026-02-05","time":"21:10:31"},{"day":"2026-02-05","time":"21:12:25"},{"day":"2026-02-05","time":"07:00:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-04
+                    [time] => 20:48:06
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-02-04
+                    [time] => 21:10:31
+                )
+
+            [2] => Array
+                (
+                    [day] => 2026-02-04
+                    [time] => 21:12:25
+                )
+
+            [3] => Array
+                (
+                    [day] => 2026-02-04
+                    [time] => 07:00:00
+                )
+
+            [4] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 20:48:06
+                )
+
+            [5] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 21:10:31
+                )
+
+            [6] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 21:12:25
+                )
+
+            [7] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 07:00:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots":[{"day":"2026-02-02","time":"20:48:06"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots_to_delete":[{"day":"2026-02-02","time":"20:48:06"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 8
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-02-02
+            [time] => 20:48:06
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots":[{"day":"2026-02-02","time":"20:48:06"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots_to_delete":[{"day":"2026-02-02","time":"20:48:06"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 8
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-02-02
+            [time] => 20:48:06
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots":[{"day":"2026-02-02","time":"20:48:06"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+No valid action found. Available actions: update_price, save_availability, get_availability, get_unbooked_availability, get_price, delete_all, delete_selected, update_remaining_slots
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots_to_delete":[{"day":"2026-02-02","time":"20:48:06"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 8
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-02-02
+            [time] => 20:48:06
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"price":98.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [price] => 98
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 8, Price: 98
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"price":98.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [price] => 98
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 8, Price: 98
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-02","time":"20:48:06"},{"day":"2026-02-02","time":"21:10:31"},{"day":"2026-02-02","time":"21:12:25"},{"day":"2026-02-02","time":"09:20:00"},{"day":"2026-02-05","time":"20:48:06"},{"day":"2026-02-05","time":"21:10:31"},{"day":"2026-02-05","time":"21:12:25"},{"day":"2026-02-05","time":"09:20:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 21:10:31
+                )
+
+            [2] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 21:12:25
+                )
+
+            [3] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 09:20:00
+                )
+
+            [4] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 20:48:06
+                )
+
+            [5] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 21:10:31
+                )
+
+            [6] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 21:12:25
+                )
+
+            [7] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 09:20:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots":[{"day":"2026-02-02","time":"20:48:06"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+Check Booked Slots - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots_to_delete":[{"day":"2026-02-02","time":"20:48:06"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 8
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-02-02
+            [time] => 20:48:06
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"price":32.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [price] => 32
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 8, Price: 32
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots":[{"day":"2026-02-02","time":"21:12:25"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 21:12:25
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+Check Booked Slots - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots_to_delete":[{"day":"2026-02-02","time":"21:12:25"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 21:12:25
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 8
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-02-02
+            [time] => 21:12:25
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-02","time":"20:48:06"},{"day":"2026-02-02","time":"21:10:31"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 21:10:31
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-02","time":"20:48:06"},{"day":"2026-02-02","time":"21:10:31"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 21:10:31
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"price":29.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [price] => 29
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 8, Price: 29
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots":[{"day":"2026-02-02","time":"21:10:31"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 21:10:31
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+Check Booked Slots - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots_to_delete":[{"day":"2026-02-02","time":"21:10:31"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 21:10:31
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 8
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-02-02
+            [time] => 21:10:31
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots":[{"day":"2026-02-02","time":"20:48:06"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+Check Booked Slots - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots_to_delete":[{"day":"2026-02-02","time":"20:48:06"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 8
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-02-02
+            [time] => 20:48:06
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-02","time":"20:48:06"},{"day":"2026-02-02","time":"07:40:00"},{"day":"2026-02-05","time":"20:48:06"},{"day":"2026-02-05","time":"07:40:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 07:40:00
+                )
+
+            [2] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 20:48:06
+                )
+
+            [3] => Array
+                (
+                    [day] => 2026-02-05
+                    [time] => 07:40:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+Entered save_availability
+Availability count: 4
+Transaction started
+Booked fetched
+save_availability ERROR: Cannot delete or update a parent row: a foreign key constraint fails (`mujeer`.`appointment`, CONSTRAINT `appointment_ibfk_3` FOREIGN KEY (`timeslot_id`) REFERENCES `timeslot` (`id`))
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots":[{"day":"2026-02-02","time":"20:48:06"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+Check Booked Slots - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots_to_delete":[{"day":"2026-02-02","time":"20:48:06"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-02
+                    [time] => 20:48:06
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 8
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-02-02
+            [time] => 20:48:06
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-13","time":"06:40:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-13
+                    [time] => 06:40:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+Entered save_availability
+Availability count: 1
+Transaction started
+Booked fetched
+Unbooked deleted
+Commit done
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"price":60.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [price] => 60
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 8, Price: 60
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots":[{"day":"2026-02-13","time":"06:40:00"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-13
+                    [time] => 06:40:00
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+Check Booked Slots - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"slots_to_delete":[{"day":"2026-02-13","time":"06:40:00"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-13
+                    [time] => 06:40:00
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 8
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-02-13
+            [time] => 06:40:00
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-16","time":"06:00:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-16
+                    [time] => 06:00:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+Entered save_availability
+Availability count: 1
+Transaction started
+Booked fetched
+Unbooked deleted
+Commit done
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"availability":[{"day":"2026-02-16","time":"06:00:00"},{"day":"2026-02-16","time":"06:20:00"},{"day":"2026-02-17","time":"06:00:00"},{"day":"2026-02-17","time":"06:20:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-02-16
+                    [time] => 06:00:00
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-02-16
+                    [time] => 06:20:00
+                )
+
+            [2] => Array
+                (
+                    [day] => 2026-02-17
+                    [time] => 06:00:00
+                )
+
+            [3] => Array
+                (
+                    [day] => 2026-02-17
+                    [time] => 06:20:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+Entered save_availability
+Availability count: 4
+Transaction started
+Booked fetched
+Unbooked deleted
+Commit done
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":9,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 9
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 9
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":8,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 8
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 8
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":10,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 10
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 10
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":10,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 10
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 10
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":10,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 10
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 10
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"price":20.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [price] => 20
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 12, Price: 20
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"price":20.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [price] => 20
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 12, Price: 20
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"availability":[{"day":"2026-05-12","time":"06:00:00"},{"day":"2026-05-12","time":"06:20:00"},{"day":"2026-05-12","time":"12:00:00"},{"day":"2026-05-13","time":"06:00:00"},{"day":"2026-05-13","time":"06:20:00"},{"day":"2026-05-13","time":"12:00:00"},{"day":"2026-05-11","time":"06:00:00"},{"day":"2026-05-11","time":"06:20:00"},{"day":"2026-05-11","time":"12:00:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 06:00:00
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 06:20:00
+                )
+
+            [2] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 12:00:00
+                )
+
+            [3] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 06:00:00
+                )
+
+            [4] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 06:20:00
+                )
+
+            [5] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 12:00:00
+                )
+
+            [6] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 06:00:00
+                )
+
+            [7] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 06:20:00
+                )
+
+            [8] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 12:00:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+Entered save_availability
+Availability count: 9
+Transaction started
+Booked fetched
+Unbooked deleted
+Commit done
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"slots":[{"day":"2026-05-11","time":"06:20:00"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 06:20:00
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+Check Booked Slots - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"slots_to_delete":[{"day":"2026-05-11","time":"06:20:00"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 06:20:00
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 12
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-05-11
+            [time] => 06:20:00
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":12,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 12
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 12
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"availability":[{"day":"2026-05-12","time":"08:20:00"},{"day":"2026-05-12","time":"08:40:00"},{"day":"2026-05-12","time":"09:00:00"},{"day":"2026-05-11","time":"08:20:00"},{"day":"2026-05-11","time":"08:40:00"},{"day":"2026-05-11","time":"09:00:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 08:20:00
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 08:40:00
+                )
+
+            [2] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 09:00:00
+                )
+
+            [3] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 08:20:00
+                )
+
+            [4] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 08:40:00
+                )
+
+            [5] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 09:00:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+Entered save_availability
+Availability count: 6
+Transaction started
+Booked fetched
+Unbooked deleted
+Commit done
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"price":50.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [price] => 50
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 13, Price: 50
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":14,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 14
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 14
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":14,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 14
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 14
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":14,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 14
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 14
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":14,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 14
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 14
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":14,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 14
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 14
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":14,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 14
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 14
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"price":600.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [price] => 600
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 13, Price: 600
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"price":600.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [price] => 600
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 13, Price: 600
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"availability":[{"day":"2026-05-12","time":"08:20:00"},{"day":"2026-05-12","time":"08:40:00"},{"day":"2026-05-12","time":"09:00:00"},{"day":"2026-05-12","time":"12:20:00"},{"day":"2026-05-11","time":"08:20:00"},{"day":"2026-05-11","time":"08:40:00"},{"day":"2026-05-11","time":"09:00:00"},{"day":"2026-05-11","time":"12:20:00"},{"day":"2026-05-13","time":"08:20:00"},{"day":"2026-05-13","time":"08:40:00"},{"day":"2026-05-13","time":"09:00:00"},{"day":"2026-05-13","time":"12:20:00"},{"day":"2026-05-21","time":"08:20:00"},{"day":"2026-05-21","time":"08:40:00"},{"day":"2026-05-21","time":"09:00:00"},{"day":"2026-05-21","time":"12:20:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 08:20:00
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 08:40:00
+                )
+
+            [2] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 09:00:00
+                )
+
+            [3] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 12:20:00
+                )
+
+            [4] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 08:20:00
+                )
+
+            [5] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 08:40:00
+                )
+
+            [6] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 09:00:00
+                )
+
+            [7] => Array
+                (
+                    [day] => 2026-05-11
+                    [time] => 12:20:00
+                )
+
+            [8] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 08:20:00
+                )
+
+            [9] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 08:40:00
+                )
+
+            [10] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 09:00:00
+                )
+
+            [11] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 12:20:00
+                )
+
+            [12] => Array
+                (
+                    [day] => 2026-05-21
+                    [time] => 08:20:00
+                )
+
+            [13] => Array
+                (
+                    [day] => 2026-05-21
+                    [time] => 08:40:00
+                )
+
+            [14] => Array
+                (
+                    [day] => 2026-05-21
+                    [time] => 09:00:00
+                )
+
+            [15] => Array
+                (
+                    [day] => 2026-05-21
+                    [time] => 12:20:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+Entered save_availability
+Availability count: 16
+Transaction started
+Booked fetched
+Unbooked deleted
+Commit done
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"slots":[{"day":"2026-05-13","time":"12:20:00"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 12:20:00
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+Check Booked Slots - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"slots_to_delete":[{"day":"2026-05-13","time":"12:20:00"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 12:20:00
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 13
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-05-13
+            [time] => 12:20:00
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":13,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 13
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 13
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":2,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 2
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 2
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":2,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 2
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 2
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":2,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 2
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 2
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"price":500.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [price] => 500
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 16, Price: 500
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"price":500.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [price] => 500
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 16, Price: 500
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"availability":[{"day":"2026-05-13","time":"09:00:00"},{"day":"2026-05-13","time":"10:00:00"},{"day":"2026-05-13","time":"12:20:00"},{"day":"2026-05-14","time":"09:00:00"},{"day":"2026-05-14","time":"10:00:00"},{"day":"2026-05-14","time":"12:20:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 09:00:00
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 10:00:00
+                )
+
+            [2] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 12:20:00
+                )
+
+            [3] => Array
+                (
+                    [day] => 2026-05-14
+                    [time] => 09:00:00
+                )
+
+            [4] => Array
+                (
+                    [day] => 2026-05-14
+                    [time] => 10:00:00
+                )
+
+            [5] => Array
+                (
+                    [day] => 2026-05-14
+                    [time] => 12:20:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+Entered save_availability
+Availability count: 6
+Transaction started
+Booked fetched
+Unbooked deleted
+Commit done
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"slots":[{"day":"2026-05-14","time":"12:20:00"}],"action":"check_booked_slots"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [slots] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-14
+                    [time] => 12:20:00
+                )
+
+        )
+
+    [action] => check_booked_slots
+)
+
+Action: check_booked_slots
+Check Booked Slots - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"slots_to_delete":[{"day":"2026-05-14","time":"12:20:00"}],"action":"delete_selected"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [slots_to_delete] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-14
+                    [time] => 12:20:00
+                )
+
+        )
+
+    [action] => delete_selected
+)
+
+Action: delete_selected
+Delete Selected - Lawyer: 16
+Slots to delete: Array
+(
+    [0] => Array
+        (
+            [day] => 2026-05-14
+            [time] => 12:20:00
+        )
+
+)
+
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":16,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 16
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 16
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":17,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 17
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 17
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":17,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 17
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 17
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":17,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 17
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 17
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":17,"price":120.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 17
+    [price] => 120
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 17, Price: 120
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":17,"price":120.0,"action":"update_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 17
+    [price] => 120
+    [action] => update_price
+)
+
+Action: update_price
+Update Price - Lawyer: 17, Price: 120
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":17,"availability":[{"day":"2026-05-12","time":"07:40:00"},{"day":"2026-05-12","time":"08:00:00"},{"day":"2026-05-12","time":"17:00:00"},{"day":"2026-05-13","time":"07:40:00"},{"day":"2026-05-13","time":"08:00:00"},{"day":"2026-05-13","time":"17:00:00"},{"day":"2026-05-14","time":"07:40:00"},{"day":"2026-05-14","time":"08:00:00"},{"day":"2026-05-14","time":"17:00:00"}],"action":"save_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 17
+    [availability] => Array
+        (
+            [0] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 07:40:00
+                )
+
+            [1] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 08:00:00
+                )
+
+            [2] => Array
+                (
+                    [day] => 2026-05-12
+                    [time] => 17:00:00
+                )
+
+            [3] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 07:40:00
+                )
+
+            [4] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 08:00:00
+                )
+
+            [5] => Array
+                (
+                    [day] => 2026-05-13
+                    [time] => 17:00:00
+                )
+
+            [6] => Array
+                (
+                    [day] => 2026-05-14
+                    [time] => 07:40:00
+                )
+
+            [7] => Array
+                (
+                    [day] => 2026-05-14
+                    [time] => 08:00:00
+                )
+
+            [8] => Array
+                (
+                    [day] => 2026-05-14
+                    [time] => 17:00:00
+                )
+
+        )
+
+    [action] => save_availability
+)
+
+Action: save_availability
+Entered save_availability
+Availability count: 9
+Transaction started
+Booked fetched
+Unbooked deleted
+Commit done
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":17,"action":"get_price"}
+Parsed input: Array
+(
+    [lawyer_id] => 17
+    [action] => get_price
+)
+
+Action: get_price
+Get Price - Lawyer: 17
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":17,"action":"get_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 17
+    [action] => get_availability
+)
+
+Action: get_availability
+Get Availability - Lawyer: 17
+=== New Request ===
+Method: POST
+Raw input: {"lawyer_id":17,"action":"get_unbooked_availability"}
+Parsed input: Array
+(
+    [lawyer_id] => 17
+    [action] => get_unbooked_availability
+)
+
+Action: get_unbooked_availability
+Get Unbooked Availability - Lawyer: 17
